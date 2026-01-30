@@ -1,0 +1,1 @@
+import{j as a}from"./index-BCyBfBFN.js";function l({title:s,src:e}){return a.jsxs("div",{className:"min-h-screen bg-white",children:[a.jsx("h1",{className:"sr-only",children:s}),a.jsx("img",{src:e,alt:s,className:"block h-auto w-full max-w-[1440px]",loading:"eager"})]})}export{l as default};

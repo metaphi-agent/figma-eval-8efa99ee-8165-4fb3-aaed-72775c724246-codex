@@ -1,0 +1,29 @@
+{
+  "figma_file_key": "cyiw8fOue3IHsBXxWPGDuk",
+  "colors": {
+    "positivus_green": "#B9FF66",
+    "positivus_dark": "#191A23",
+    "positivus_grey": "#F3F3F3",
+    "positivus_black": "#000000",
+    "positivus_white": "#FFFFFF"
+  },
+  "typography": {
+    "font_family": "Space Grotesk",
+    "h1": { "font_size": 60, "line_height": 76.56, "font_weight": 500 },
+    "h1_mobile": { "font_size": 43, "line_height": 54.868, "font_weight": 500 },
+    "h2": { "font_size": 40, "line_height": 51.04, "font_weight": 500 },
+    "h2_mobile": { "font_size": 36, "line_height": 45.936, "font_weight": 500 },
+    "p": { "font_size": 18, "line_height": 22.968, "font_weight": 400 }
+  },
+  "radii": {
+    "pill": 7,
+    "button": 14,
+    "card": 45
+  },
+  "spacing": {
+    "page_width": 1440,
+    "content_width": 1240,
+    "desktop_padding_x": 100
+  }
+}
+

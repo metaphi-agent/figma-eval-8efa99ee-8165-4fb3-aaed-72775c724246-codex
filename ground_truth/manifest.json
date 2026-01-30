@@ -1,0 +1,12 @@
+{
+  "figma_file_key": "cyiw8fOue3IHsBXxWPGDuk",
+  "total_frames": 5,
+  "frames": [
+    { "name": "Home", "node_id": "330:762", "gt_image": "Home.png", "target_route": "/" },
+    { "name": "Style", "node_id": "325:241", "gt_image": "Style.png", "target_route": "/style" },
+    { "name": "My Website", "node_id": "430:231", "gt_image": "My-Website.png", "target_route": "/my-website" },
+    { "name": "Feedback", "node_id": "781:148", "gt_image": "Feedback.png", "target_route": "/feedback" },
+    { "name": "Celebration Sale", "node_id": "812:150", "gt_image": "Celebration-Sale.png", "target_route": "/celebration-sale" }
+  ]
+}
+
